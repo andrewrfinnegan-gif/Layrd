@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Layrd",
+    "slug": "layrd",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4ECDC4"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.layrd.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Layrd needs your location to provide accurate weather-based clothing recommendations for your runs.",
+        "NSCameraUsageDescription": "Layrd needs camera access to let you photograph your running gear for your digital closet.",
+        "NSPhotoLibraryUsageDescription": "Layrd needs photo library access to let you select photos of your running gear."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4ECDC4"
+      },
+      "package": "com.layrd.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-location",
+      "expo-image-picker"
+    ]
+  }
+}
